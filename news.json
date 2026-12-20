@@ -1,101 +1,45 @@
 {
-  "updated": "2026-12-19T05:31:12.161Z",
+  "updated": "2026-12-20T05:26:23.748Z",
   "count": 15,
   "articles": [
+    {
+      "title": "प्रधानमंत्री धन-धान्य कृषि योजना (पीएमडीडीकेवाई) - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JT3Z6U2NZV2R4dWtLd1pWbjBFRm9zZHA1X053M0F0SzRweFJ4QXg1TnJrUDhuM3ZxYWoySU9CS1E0cW9RLUxRbUVtMmZ3ZDNKakM4M01oUllrMmZUWE44Y3R6QmhZU1htNUprNWVka0xJUUh5WVVV?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5JT3Z6U2NZV2R4dWtLd1pWbjBFRm9zZHA1X053M0F0SzRweFJ4QXg1TnJrUDhuM3ZxYWoySU9CS1E0cW9RLUxRbUVtMmZ3ZDNKakM4M01oUllrMmZUWE44Y3R6QmhZU1htNUprNWVka0",
+      "source": "Press Information Bureau",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "भारत-अमेरिका व्यापार समझौता: किसानों के हितों की असली परीक्षा अब | विचार - Jansatta",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEJnZkdjTHV6MVQtVUFOTThfR0hudHBiTnlwRDg1UHdpNEZTNjFUSlFUdFN2TWdndG5XZzBaMTBlSEFRc3h2cXJyeEdrMXdaUm9LZVlnY0lRZzhBN0NmMWJ2VFk0UzlwMHRwMFBkUzZMdDg5ZnBaV2o5OXdXX0lNSXhsaHppa1o1bkVXQVpRZ9IBlgFBVV95cUxOMFVBRHI3aU1RdnVFSlFpMmhNMHJKcHlOdmNUVjRXYnpRS0JEY29mcGtTbzFZS2ozUmpjU05ydlZubEZMRy1ENWpEc2ZyRXlCcVFvLVlSNHhONWhXUDFkaUxvaVlVQUZWckQ1Z2wzUFF2d25FNFAwNXMzRVh3WHk5ckxvbnRIWkhNTXA3VU53UlN5M2V0UFE?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEJnZkdjTHV6MVQtVUFOTThfR0hudHBiTnlwRDg1UHdpNEZTNjFUSlFUdFN2TWdndG5XZzBaMTBlSEFRc3h2cXJyeEdrMXdaUm9LZVlnY0lRZzhBN0NmMWJ2VFk0UzlwMHRwMFBkUz",
+      "source": "Jansatta",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "भारत-अमेरिका ट्रेड डील: व्यापारियों को दिखे निर्यात के अवसर, तो किसान नेताओं ने बताया 'घाटे का सौदा' - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa2MwdlhET3VuZUN1THdjWUdtUjByTDRFSUhpNFA4VUoxaFdDUm5kN21ySnBCOFRKM0RVdHpvWUwzMFMyTjFLdmpOTXNlUXM2LW9NaGJZVWozaVI5M2NyU0Q0VWpaSUR4NmhjaUthMGw5N3VYRk50c29obG5BZklaZzBtc3hLcUJ5TEJBWlYtV2FFU1g0MmE3ZktYdDZpS2tHbkdLRmpQOGE0NnJBaWRNOXJSZkxDTXE40gG-AUFVX3lxTE9iM1VCTEl1dmoxUTBiYnh5WFBYaldTc05nazBRX01XNFpRYnI3TTRiQXp1Q2NsU1dTWHZCWUI1bWwwekh0cXg1el9UQlNYZUpiRURiYzV5cWtjYUx1cThDRzlyZEYzYjdoMUpGVXRTQ2RkbzRhc1ZFYVM1QWhBYzY2Q2lVVEtYdnZ5dU5EcDN0QVQwWG1MQ2RhTk8xc0NKQVJHOUJwUmpYV25Cc29qYnJJODFsSW9Ob2t2Qm9xakE?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa2MwdlhET3VuZUN1THdjWUdtUjByTDRFSUhpNFA4VUoxaFdDUm5kN21ySnBCOFRKM0RVdHpvWUwzMFMyTjFLdmpOTXNlUXM2LW9NaGJZVWozaVI5M2NyU0Q0VWpaSUR4NmhjaUthMG",
+      "source": "ETV Bharat",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
     {
       "title": "महिला किसान दिवस 2026: कृषि विकास और विकसित भारत के निर्माण में महिलाओं की भूमिका पर जोर - DD News",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNGtsUWxwOENCOGNlZHFJU2IxalhlZFJvQXlpbGFNYllZTnhpWHkxbXRPUG1acndoanJYdk1Tdk9XaWNSTkYycUsxRnUxZkdPaFB3T3BYclViUC1YUEdFNU5pdWduaHhaX3FucGEtVDVlVWNuRXJxNDNRT1NtT1dtd1Z2M0JuX2hmUEpiOEloNWhhSnJFb2JnandhMFNlX0pKOFlUT1Y5Q2M3SGI3R2t4ZG0wZXQzdks1R0dFU3dOM0JUSjlESm1tSG9JdVZFVzRVcVZEbDAzRUM?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNGtsUWxwOENCOGNlZHFJU2IxalhlZFJvQXlpbGFNYllZTnhpWHkxbXRPUG1acndoanJYdk1Tdk9XaWNSTkYycUsxRnUxZkdPaFB3T3BYclViUC1YUEdFNU5pdWduaHhaX3FucGEtVD",
       "source": "DD News",
-      "pubDate": "2026-12-19T05:31:07.085Z",
+      "pubDate": "2026-12-20T05:26:18.294Z",
       "image": ""
     },
     {
-      "title": "Mandi News: प्रगतिशील किसान भारत भूषण बने माउंटेन एग्रीकल्चर प्रमोटर - Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQajFYYXhXMTBLYTZhd2tZbXlPa09Kby13WTR0X0owR28yYkRWdE82MzliTDYxUFVfU2ZqelhMd2Y3RUp3akI4cnpHRFBzdHpHUTY0X0Vpa29neHdCUXpYclhfTkU3RzkxNmtuYWVPYUNTZkRiX1ZXTlhLaFpEeHBwMHYxN2NVZlJ3RGlrUjk3WFZONkstTEREQTRvT2t4R1NBN09ob045dHRWT3I0ZUtaRVJWdDE0SWFPSzJkaHNfWGNKWmJxTUFwMnJ5emFQQWhXN2N0OURWNzFETU5waDc4WFo5WGRyZHNJaXFUN0F0R3FFM0ZERHhxQThOcVhQQdIBgwJBVV95cUxObXkxRE9xMHJFSVI1UW1iNHdLand4eWUybzEzN1pyQ2lQVjFocWtrUHJBSHRJenBSTDFzNHFHLVZodnpkXzFyRHNCYV94bTFPaUdXSDBjZHRCMWRzUzgxQTVRdjZSOXlkNEhLQmQ2VW9ZWWZOR3pQWmJ5MzQ0WmNEQ0twLUhZRXpWMzFZTldOdFdZdDFlNmFhWFFydmNuVXJycUNXbVRvTHh1UkF6LXkxSFhlalhWY0Q1YndRN2pVS2luaXNoNE5lYXhwRXNxWEdSWFNIUmNlZjNFR1hFM3ctN3Y0NXA3b1FjOHUzM3YtR1dFS19JS0IySDk2X1FvR1VXRDVN?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxQajFYYXhXMTBLYTZhd2tZbXlPa09Kby13WTR0X0owR28yYkRWdE82MzliTDYxUFVfU2ZqelhMd2Y3RUp3akI4cnpHRFBzdHpHUTY0X0Vpa29neHdCUXpYclhfTkU3RzkxNmtuYWVPYU",
-      "source": "Amar Ujala",
-      "pubDate": "2026-12-19T05:31:07.085Z",
-      "image": ""
-    },
-    {
-      "title": "किसान पंजीकरण में राजस्थान भारत में पहले स्थान पर, 94.80 लाख पंजीकृत - दैनिक भास्कर हिन्दी",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaEY3YTlabGZhRVJTU0FONW9LMll6TmFNZk16VnNJb1FkTTg1ZGNSZEdFZEl2QmZEVFA2eVpINnZiNk1hNC03Wk8xUGNiZkxxUG1Way03R2NpNGVhaWpOWnQ5dWxHak9QNHlPZ2NYYnhWeXVCZEZ4YnJZcjVVZTA2WjNhajJtRFRwWG1qbU1ZV3U3SFRrektmOXFabnlHVGFsYUZwd3NXQWIycVRGdDhGRHlPNWhTR1M4NWVaWG5DT3pCTEFCTnRqMG9pbjVuUFVlTU1EQy0ydUtIbXZQTGxRN0NyVVhiZEhkMGc?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaEY3YTlabGZhRVJTU0FONW9LMll6TmFNZk16VnNJb1FkTTg1ZGNSZEdFZEl2QmZEVFA2eVpINnZiNk1hNC03Wk8xUGNiZkxxUG1Way03R2NpNGVhaWpOWnQ5dWxHak9QNHlPZ2NYYn",
-      "source": "दैनिक भास्कर हिन्दी",
-      "pubDate": "2026-12-19T05:31:07.085Z",
-      "image": ""
-    },
-    {
-      "title": "भारत में नहीं बिकेंगे अमेरिकी कृषि और डेरी प्रोडक्ट, पीयूष गोयल ने साफ किया रुख; सेब किसानों को भी दिया भरोसा - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFYxMFc0aXI5MlczSWE4R0szVnptQkY1YlJaMnd1MW44eVBVRU9mbXNHZ1JQZHVLTWpqdzR5NGM2VmxuMDE2dEFQZTFVdzBENHhVNFB3YlY3bHd1Tm54TzZuaDRkT09ZVjRxdkEteVN6YzExbjU3a01VU1pYZElrQjgzR1RqU042VjJyMVRNbmxoNWpqOHRtNXRaSkRFcXprVmc?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFYxMFc0aXI5MlczSWE4R0szVnptQkY1YlJaMnd1MW44eVBVRU9mbXNHZ1JQZHVLTWpqdzR5NGM2VmxuMDE2dEFQZTFVdzBENHhVNFB3YlY3bHd1Tm54TzZuaDRkT09ZVjRxdkEteV",
-      "source": "Jagran",
-      "pubDate": "2026-12-19T05:31:07.085Z",
-      "image": ""
-    },
-    {
-      "title": "भारत-अमेरिका ट्रेड डील से किसानों को क्या मिला, जानें किसे होगा फायदा - AajTak",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVZEdVhOQndYS2VLZ2ZSRUJ2SjYxeHVjYVI4OGFkU1FmU3M1ZXRDVVdLVWhWSUdNNldJVGotaENGYkg2dXgyOE01NnJvckhfNG9IQnN6dkVkUVY3SUNzWWo3VTJucXlnelZqeHBiM0dHMkFjaUFNSUp5cFZfWkVZbm9uTGJuOGx6alkxREhpbl9UZm4xdVlzNTN3a3dlSXZCZDNQb0FIdVdXUjRSYzNVcnRMNTVCQ2FIaFZDQWNZTFduQmtxeUxlc1lZaXpFb21PSFRrVjZWMmdNVDAyWnZIZdIB5gFBVV95cUxNUUxhWGQ2UFdWYkpDMHhVcFJqN2NEcW02dVZHcHptLTVBLUpqaFBUSl9pSF9za3lmUXZjd2ZSaU5qS05PcFRSOThMdHE3Z25uZ0ZiQ1BCQnBaSFFvN3pjQVZWS3p4UEkyUjhfTkxqekFxVEhuTEZFU0lXUVdlbHhoR0p3cldNQkhDQlR3Nl9hZ043d3pfV0JXN3ZtcFJuQmtmVHg2Q2tnYXY2YzM4ZFpUYndxRndCVE1ORUJVSDdGSmJNUlYzNEotdWNCa0ZHSWRIS0N0a1lLY0w3QXdFUWtlU0tGWDduQQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVZEdVhOQndYS2VLZ2ZSRUJ2SjYxeHVjYVI4OGFkU1FmU3M1ZXRDVVdLVWhWSUdNNldJVGotaENGYkg2dXgyOE01NnJvckhfNG9IQnN6dkVkUVY3SUNzWWo3VTJucXlnelZqeHBiM0",
+      "title": "मारे गए घुसपैठिए को किसान बता रहा पाकिस्तान, BSF का पलटवार- उसने जवानों पर गोलियां चलाईं - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2dfVFBScnlJdW1IdXZuajkwQTVRUVFaeXVNUUhEM0ozcFg1ZHVBWk9hRUZDNTZLb1FTcEJKZzBsZjBtMnBRSWVpTDRKVVlieUhLS2dCaFV4NWE3eC1QUVlSR2MtdV9GNW5CQmdkVkZzWEZjbmIwS19oTFRiQnpPM1p3NnZFTUluZi1teHRBbkpnOGJiTGlvWUNjVkotZHByQXNhaWZRZElxWks0ckVYNkhjNHdoNzVKcEdOcWxwblBRUVpva2NSWUU2b0JvMjJsVzFVMS0zVjbSAd4BQVVfeXFMUHNYazVVbXJQSm5UWm84MWZneUcwaWZnMk9LZHFYYUp1RWN4U3dSSW5PNXNBU2sxRWI2Y0xMQnc0ZmVHcEZmTVhUMlhDUjRMNEZyX01SUk5OclBBN2FOSUl4NnJHWUZ3UV9fc1lSdXhIVTc1NEhVWmM0eUhUdDAxN3J6R3B4UkVRdWRsbV9KRVRPZDYwUHExQzdIejhSN0dSazFGOTRtT2VWanhyd0Jxd25BcFZwREdyWlkzelhjZDlUVEd6STYzajdSYU93cExDNFNFOXNxTGN6aEtESXJB?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2dfVFBScnlJdW1IdXZuajkwQTVRUVFaeXVNUUhEM0ozcFg1ZHVBWk9hRUZDNTZLb1FTcEJKZzBsZjBtMnBRSWVpTDRKVVlieUhLS2dCaFV4NWE3eC1QUVlSR2MtdV9GNW5CQmdkVk",
       "source": "AajTak",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "कृषि मंत्री शिवराज सिंह चौहान ने कहा- भारत-अमरीका व्‍यापार समझौता किसानों के हितों को सर्वोपरि रखते हुए किया गया है - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJpMXZ2ZDdGMkVkbmNqTlN5N1dhY2RDZDVMejE2RHhMcGZaX1VDbUdha0VYNnlBeTY3aVJsQTVZeXdNYUhkdWx1dTFJdVl5aG1QdDFieFAzZG40YXYxbkQ4MnlMWnAxNjJoTEJnZDR0ckF5XzV0U3Z2UVlVbTJqU21ZbkQ1aHFBejRNYlhjdThyV3BlTXpKajJTQW8xZDFrQ19JMEl2dFo3QUFR?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJpMXZ2ZDdGMkVkbmNqTlN5N1dhY2RDZDVMejE2RHhMcGZaX1VDbUdha0VYNnlBeTY3aVJsQTVZeXdNYUhkdWx1dTFJdVl5aG1QdDFieFAzZG40YXYxbkQ4MnlMWnAxNjJoTEJnZD",
-      "source": "News On AIR",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "भोपाल में ट्रेड डील पर किसान नेता शिवकुमार कक्का की चेतावनी, बोले- किसानों के हितों से समझौता बर्दाश्त नहीं - Navbharat Live",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnhIMmQwZXJMdllJTzk1ZUw2akxzR0lIQkxaV0I5TkxIOHZEVVhadVJjRzEzY2FfZ2Y1b1VhMjV3VFlTT0hvZFFTMTRJR1B1WThtWlY3UG5kbFpMY3RNR0ZhelpzQnUyNmVuUmEwdzhET2JreWRDTXhUWkJjRldTdEJVZUZoOVp5a2pjRHZ0clpVbE5CUVoxdDN1dWRRYnBNVVVLWDJPM0fSAbYBQVVfeXFMTTFUWWpFOXZyb2pLWTh6bWgxYThXT0cwdy1GMFpXbVhwS2J6ZEhEY3J4aE5TYWFRMmFWM1RCQkROU1I5SUZYel83b0ZSNnczRHZEZjVCblo4dG5NZ1lhTlJ2UV92ZjJWSmhLbG9zNVJxUUNqb2ktTEN2UEJzeVNkYl9lenhxcEhDRGROclYyTEFzMlZaRVltUnY4bE1kd0gyc2I3UGVBei02VmxJTHVMRDZ4dk85bWc?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnhIMmQwZXJMdllJTzk1ZUw2akxzR0lIQkxaV0I5TkxIOHZEVVhadVJjRzEzY2FfZ2Y1b1VhMjV3VFlTT0hvZFFTMTRJR1B1WThtWlY3UG5kbFpMY3RNR0ZhelpzQnUyNmVuUmEwdz",
-      "source": "Navbharat Live",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "US से ट्रेड डील को लेकर सरकार-विपक्ष के बीच सियासी जंग के केंद्र में क्यों हैं कृषि - ABP News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0g5Y2toajdOa3lQY2VfMF9mLU01bWpZR3BrOVVCeFZzbE9keFBYVzJ4TGpCaTk4QzF1OENlR1JSUXVFcEhyMTgxc1JQeUYyTkU2b3ZlejQxeGc1SlpBS28wTHVacjhrdHp6TEtBTHVuTk5XNS1EQ2phbW1tMUFDbmVYeDUxYVhqUkxieXBXRHY0eHFtX09yYWhWY1gwUy15VHN1MHRtZU9uTksxLUhPMVBUbGNkbExtQWVhVTlBUk5EWGF5ZWRMMdIBzgFBVV95cUxOQUYyMkk4WW51ZG4zdUZkYTFCWjJXN09vemdPRWU4enF2QnBDbUdPcUpReUhQNmV2aXk5enRnLW81a0ZhM3lrNmdNRXZNdVRkQUxnd2ZPN21lYVQ1cnhsNmRXcmNWRXJ3STR5Sm5PdmFGUy1jY3U3Ti14d3R6V3V4a2ZTVTQyYXYtNmZhWHg5bDRPeUNQT1pXZ05kYkJBOERNNHY5U3RNdWpJVWJ4T3drbVAzR0kyWHZPSGxMOEYxeExKcWJOWlVUVEtwYTJnUQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0g5Y2toajdOa3lQY2VfMF9mLU01bWpZR3BrOVVCeFZzbE9keFBYVzJ4TGpCaTk4QzF1OENlR1JSUXVFcEhyMTgxc1JQeUYyTkU2b3ZlejQxeGc1SlpBS28wTHVacjhrdHp6TEtBTH",
-      "source": "ABP News",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "हरियाणा के किसान भारत-अमेरिका प्रस्तावित व्यापार समझौते के विरोध में 14-15 दिसंबर को करेंगे प्रदर्शन - ChiniMandi",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFN0OGtXS2pMZmc1YTYwcERLejczSXJpaWFna3RwNUdobDRNWFF2bFI3MFRScHExVDF3N3dJaWpPN2R5NWxqUXNjUXRzOHpsbW9WVmVsZFVHS1c5Vk0tYVloYTV3dDhoNEF6VUFmc1c0dVc3dnNZOXF5OHIzSlJqRnBmR0l5eUxaMTNqc2tCUXN0NE1JZ1dza1htTFpmdUtVQ01PdExvLWRXM2FTb1pWWUdqeVRCSDQybnZkaFFWU18yU0Q2UEtiR0RJVTMwUm1QWnJLSVh3?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFN0OGtXS2pMZmc1YTYwcERLejczSXJpaWFna3RwNUdobDRNWFF2bFI3MFRScHExVDF3N3dJaWpPN2R5NWxqUXNjUXRzOHpsbW9WVmVsZFVHS1c5Vk0tYVloYTV3dDhoNEF6VUFmc1",
-      "source": "ChiniMandi",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "भारत-अमेरिका ट्रेड डील भारतीय किसानों को कर देगी खत्म - राहुल गांधी - The Federal Desh",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUy10VmVrTTdqUFdBNUxLQ0pQT3BPQ3hNSGEyTmhJaVJOYmdyLXZGU2Rnd1pNS0hFYXQyQXpjTHRNY0hBT05VTGNLeGVEaTBIcV9WQU9uakZDalk3cVJBMk5xLWxQNHFJLWFxdk4wSXFzajZDTC1wbDY3X2dCSnpQbEdSXzZTOWszRWJOaQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQUy10VmVrTTdqUFdBNUxLQ0pQT3BPQ3hNSGEyTmhJaVJOYmdyLXZGU2Rnd1pNS0hFYXQyQXpjTHRNY0hBT05VTGNLeGVEaTBIcV9WQU9uakZDalk3cVJBMk5xLWxQNHFJLWFxdk4wSX",
-      "source": "The Federal Desh",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "भारत-अमेरिका व्यापार समझौते के खिलाफ भिवानी में किसानों का प्रदर्शन, मोदी-ट्रंप के फूंके पुतले - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEwydVZwalJXdzNTV2N1OUZMOC10aUNCdldXXzFZZkROdGxYWHFCVFZtaVZvb0ZBOVlfZDZyN3ltVHFnUmxoWE1iMGRhbDlKZ0ZDZC1hZ2RXbWlGa0hlOVd6d21MUURTbTQwdTdodlEtX1MxZzBaNEJqRW5UZF9iVFQwX1lyUl85Q2dvRWtHREI0TzZ5Si0yTmNGVkRWNURBM2tfTXp1NkFpcVBvcVNXV1BnZTRGY201UGFDdVBMTVR4QzBBYXQwZ1dZa0s4Z9IB0wFBVV95cUxQeFNhNTcyQmo5bDk3QVZNY2NMNkt2bTFnTExQZVgzc0g5NVRmeWM1WkhMZGFGMmhFMXMzN1ZhMzZpV1BxTURLMXZKVUFRYkdfd1NNZmxmS0JReHZfOWZldWNQWTl6RklpcWN0YThOTFhLSlNIRzRVeWViOW42MXQ1OXlrWWItZ3B5bkFHcUg4N0Q3bDVqNFBCVzRjX1ZPTmpTNlJrTmcwMEpQYWE1S0JnbzdGckstSTl4ajZVQ2luSC1ZTXM2dGpYb2ItQmxKWk5hdmZN?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEwydVZwalJXdzNTV2N1OUZMOC10aUNCdldXXzFZZkROdGxYWHFCVFZtaVZvb0ZBOVlfZDZyN3ltVHFnUmxoWE1iMGRhbDlKZ0ZDZC1hZ2RXbWlGa0hlOVd6d21MUURTbTQwdTdodl",
-      "source": "ETV Bharat",
-      "pubDate": "2026-12-19T05:31:07.086Z",
-      "image": ""
-    },
-    {
-      "title": "कृषि से स्वास्थ्य तक, भारत में AI के फायदे दिखे: विश्व बैंक - DD News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTJuM1NtREdFVnU2Q0UzU3ZLSkVTV1JNUjc2Tm9ZQXo3a0Z1c01PUWMzQk1oVlZ6T1pnZzRmOUxZTzcwUWNCc3E3ZWRzWjIyc1lWZHpoOVEtbGZEeHMzWVR0MmJpR1Y1S3d5Snk0MjQzUzdXNGhGRVRLeUhRRnF5SkJNZkt4SkNBQjhjSW1sUlY1dms?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTJuM1NtREdFVnU2Q0UzU3ZLSkVTV1JNUjc2Tm9ZQXo3a0Z1c01PUWMzQk1oVlZ6T1pnZzRmOUxZTzcwUWNCc3E3ZWRzWjIyc1lWZHpoOVEtbGZEeHMzWVR0MmJpR1Y1S3d5Snk0Mj",
-      "source": "DD News",
-      "pubDate": "2026-12-19T05:31:07.086Z",
+      "pubDate": "2026-12-20T05:26:18.294Z",
       "image": ""
     },
     {
@@ -103,23 +47,79 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLU83bTBLaUJXYkplbTVISjNJbTl2Nnp0LUVWdERlWFg2YXZyd1cwSXBDWEhBQU5NS051Y2JOVC1OS01ybUZTTmh4ZWRwd3VCeDFhd1lHNUV6bXcxamMzQk1qR3lKWmc4M0doMFN3RjF1Tjd4ZkFBRGlzcWhXZkhYZENtMjgtSFBsVEE3a0xlMVBKRWRGbTVPNHROX1VJQXdzcF9xUE94MGp1N3oyVUV3VE11OHBYUQ?oc=5",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNLU83bTBLaUJXYkplbTVISjNJbTl2Nnp0LUVWdERlWFg2YXZyd1cwSXBDWEhBQU5NS051Y2JOVC1OS01ybUZTTmh4ZWRwd3VCeDFhd1lHNUV6bXcxamMzQk1qR3lKWmc4M0doMFN3Rj",
       "source": "Jagran",
-      "pubDate": "2026-12-19T05:31:07.086Z",
+      "pubDate": "2026-12-20T05:26:18.294Z",
       "image": ""
     },
     {
-      "title": "इंडिया-अमेरिका ट्रेड डील से अमेरिकी किसान क्यों हो सकते हैं निराश? एक्सपर्ट ने बताया - AajTak",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSWlaNEVBMUZwRk1tbVFmTlFwdDR5a3VqejNNY05xVlpSMDdoZHpvM3BJZzVKYXcxWFI1TEZ0ZHlyWVAtWkVOZlBfS3FMbUZ4SnFlRm9sTTRRdlc1eTZkQzlPMFNyZ3ZDTDFtMGJfcmh0Qzgtazk4X1ZsLW9RLUg4TGNfSFg5TjZKU3EyQ0RweTJzUW14dmdSV1VuSUZacUhoYThzQ2VwandLaF9KY0ZLa2RfdmZFS21OdnlrU1hQUGhneURkT3d0MFkwTk9OTERWLUVrbDZrb19GeVBSbXE5QjFkM0hBUTFyVWREMVhMZmJBS3JvYTQtRlJXTEU4VjDSAYQCQVVfeXFMTktHdGZsb0t6ZUdHeXAtNUlyQ2ZaNHg2S2RFVTIwd2pGa1RxVlBmOGRMMUdERThkdU5sTnpLR3dvT2g4UGdiWGZ2UktGejdnVXRZNTJTbERBMlRUdGpneURXNWhxeXpZX2hMeEpkMTViV1R3UFI0NjF6QXAzWjVVcHpiWUN1TjhqSXlKYXhWaGRLc2djVVg4MWlPcXF0eFEzOXhnLVhrTkNlakxWM3FTU01DTE5iSDB6RGkyVHRFSG9UMi1vR0hJQzhqRy11S3luOGxUcEw1bGs2WU1nNVBYejU4dGdhYnNGNW9WRHp0S05MYmFlamlzNDVWMTlLRlZkdkFIbWQ?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSWlaNEVBMUZwRk1tbVFmTlFwdDR5a3VqejNNY05xVlpSMDdoZHpvM3BJZzVKYXcxWFI1TEZ0ZHlyWVAtWkVOZlBfS3FMbUZ4SnFlRm9sTTRRdlc1eTZkQzlPMFNyZ3ZDTDFtMGJfcm",
-      "source": "AajTak",
-      "pubDate": "2026-12-19T05:31:07.086Z",
+      "title": "कृषि मंत्री शिवराज सिंह चौहान ने कहा- भारत-अमरीका व्‍यापार समझौता किसानों के हितों को सर्वोपरि रखते हुए किया गया है - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJpMXZ2ZDdGMkVkbmNqTlN5N1dhY2RDZDVMejE2RHhMcGZaX1VDbUdha0VYNnlBeTY3aVJsQTVZeXdNYUhkdWx1dTFJdVl5aG1QdDFieFAzZG40YXYxbkQ4MnlMWnAxNjJoTEJnZDR0ckF5XzV0U3Z2UVlVbTJqU21ZbkQ1aHFBejRNYlhjdThyV3BlTXpKajJTQW8xZDFrQ19JMEl2dFo3QUFR?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJpMXZ2ZDdGMkVkbmNqTlN5N1dhY2RDZDVMejE2RHhMcGZaX1VDbUdha0VYNnlBeTY3aVJsQTVZeXdNYUhkdWx1dTFJdVl5aG1QdDFieFAzZG40YXYxbkQ4MnlMWnAxNjJoTEJnZD",
+      "source": "News On AIR",
+      "pubDate": "2026-12-20T05:26:18.294Z",
       "image": ""
     },
     {
-      "title": "भारत - DD News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNal8zTV9IYUNZaW91eDRGdjBQbFJGWk4wZDdlUE9YVTRjaVB5YU1jbmtDWjBfNVRNVEdlYTNiZXowcHhaYS1ibnB1LWVHVXZKSUFWY3J4ZDR0WTZWUXRCN0lpcWNVbkxRTFRVbkZyeDdyRUFhNVBfbTltWEJQX2lxNGxiWk5jZm82TXFDYlFpMlJPaldjU3c3aEEzTGJsS05aVEN5Rm1wekw1LTdTNUJYdVZfSDQ2b19PQUtESg?oc=5",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNal8zTV9IYUNZaW91eDRGdjBQbFJGWk4wZDdlUE9YVTRjaVB5YU1jbmtDWjBfNVRNVEdlYTNiZXowcHhaYS1ibnB1LWVHVXZKSUFWY3J4ZDR0WTZWUXRCN0lpcWNVbkxRTFRVbkZyeD",
+      "title": "भोपाल में ट्रेड डील पर किसान नेता शिवकुमार कक्का की चेतावनी, बोले- किसानों के हितों से समझौता बर्दाश्त नहीं - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnhIMmQwZXJMdllJTzk1ZUw2akxzR0lIQkxaV0I5TkxIOHZEVVhadVJjRzEzY2FfZ2Y1b1VhMjV3VFlTT0hvZFFTMTRJR1B1WThtWlY3UG5kbFpMY3RNR0ZhelpzQnUyNmVuUmEwdzhET2JreWRDTXhUWkJjRldTdEJVZUZoOVp5a2pjRHZ0clpVbE5CUVoxdDN1dWRRYnBNVVVLWDJPM0fSAbYBQVVfeXFMTTFUWWpFOXZyb2pLWTh6bWgxYThXT0cwdy1GMFpXbVhwS2J6ZEhEY3J4aE5TYWFRMmFWM1RCQkROU1I5SUZYel83b0ZSNnczRHZEZjVCblo4dG5NZ1lhTlJ2UV92ZjJWSmhLbG9zNVJxUUNqb2ktTEN2UEJzeVNkYl9lenhxcEhDRGROclYyTEFzMlZaRVltUnY4bE1kd0gyc2I3UGVBei02VmxJTHVMRDZ4dk85bWc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUnhIMmQwZXJMdllJTzk1ZUw2akxzR0lIQkxaV0I5TkxIOHZEVVhadVJjRzEzY2FfZ2Y1b1VhMjV3VFlTT0hvZFFTMTRJR1B1WThtWlY3UG5kbFpMY3RNR0ZhelpzQnUyNmVuUmEwdz",
+      "source": "Navbharat Live",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "असम: पीयूष हजारिका ने बाजाली और बारपेटा में कृषि और सिंचाई योजनाओं की समीक्षा की - Lokmat News Hindi",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFR1RmNEVnlNQlhFcFdBRlVmQ3RqclE2MnI3bElaYXFaM215S1dWYzF6a0Q2YW5nSFJuUTJjYi1XYkxpSVEzNEl1Rk55Q0RVdWlCSUMtNEp6Sk5nOHVTa0ZsRGpZazZXYWJJcUdsOUFlUTA2NzJLZnhRNjRHTFJNNy0tQUxuNDFkRmpWeS1rV2NTUWtWcjZKbHNyai1qSVpFQ1VnYm45VXVTVVpDS2ZmMnByZGFld0JkYkVzaHRhRnRnNS1OaFVF0gHMAUFVX3lxTE10aFZkSlp2aHlPOUJuYWFFbVp1ZHlCdmNmeldBVDcyV1pHWHBNSkxzZ2lNS2hXMG12S1hLVTR4YzJGejJWbE0yWEVIQXg1OGt0enFOT2dsTlpBc0hmMXVxTlcxdzFDMGJoYkxFaGpOMzRZeXplYXItV1FuX25YcHJoRkhpUnZnb0dzVnhOQ09ZaW5BRmlSM1M1SVdzSy1WeGN3UEFjMUs0MTRqY3BLYnFnckFDMGhsUm5kODR6QWt3dy12NVVqdU45M3FOTQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFR1RmNEVnlNQlhFcFdBRlVmQ3RqclE2MnI3bElaYXFaM215S1dWYzF6a0Q2YW5nSFJuUTJjYi1XYkxpSVEzNEl1Rk55Q0RVdWlCSUMtNEp6Sk5nOHVTa0ZsRGpZazZXYWJJcUdsOU",
+      "source": "Lokmat News Hindi",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "किसान पंजीकरण में राजस्थान भारत में पहले स्थान पर, 94.80 लाख पंजीकृत - दैनिक भास्कर हिन्दी",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaEY3YTlabGZhRVJTU0FONW9LMll6TmFNZk16VnNJb1FkTTg1ZGNSZEdFZEl2QmZEVFA2eVpINnZiNk1hNC03Wk8xUGNiZkxxUG1Way03R2NpNGVhaWpOWnQ5dWxHak9QNHlPZ2NYYnhWeXVCZEZ4YnJZcjVVZTA2WjNhajJtRFRwWG1qbU1ZV3U3SFRrektmOXFabnlHVGFsYUZwd3NXQWIycVRGdDhGRHlPNWhTR1M4NWVaWG5DT3pCTEFCTnRqMG9pbjVuUFVlTU1EQy0ydUtIbXZQTGxRN0NyVVhiZEhkMGc?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaEY3YTlabGZhRVJTU0FONW9LMll6TmFNZk16VnNJb1FkTTg1ZGNSZEdFZEl2QmZEVFA2eVpINnZiNk1hNC03Wk8xUGNiZkxxUG1Way03R2NpNGVhaWpOWnQ5dWxHak9QNHlPZ2NYYn",
+      "source": "दैनिक भास्कर हिन्दी",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "हरियाणा के किसान भारत-अमेरिका प्रस्तावित व्यापार समझौते के व��रोध में 14-15 दिसंबर को करेंगे प्रदर्शन - ChiniMandi",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFN0OGtXS2pMZmc1YTYwcERLejczSXJpaWFna3RwNUdobDRNWFF2bFI3MFRScHExVDF3N3dJaWpPN2R5NWxqUXNjUXRzOHpsbW9WVmVsZFVHS1c5Vk0tYVloYTV3dDhoNEF6VUFmc1c0dVc3dnNZOXF5OHIzSlJqRnBmR0l5eUxaMTNqc2tCUXN0NE1JZ1dza1htTFpmdUtVQ01PdExvLWRXM2FTb1pWWUdqeVRCSDQybnZkaFFWU18yU0Q2UEtiR0RJVTMwUm1QWnJLSVh3?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFN0OGtXS2pMZmc1YTYwcERLejczSXJpaWFna3RwNUdobDRNWFF2bFI3MFRScHExVDF3N3dJaWpPN2R5NWxqUXNjUXRzOHpsbW9WVmVsZFVHS1c5Vk0tYVloYTV3dDhoNEF6VUFmc1",
+      "source": "ChiniMandi",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "भार���: हर बूँद में अधिक उपज, छोटे किसानों के लिए खेती के नए रास्ते - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xa0dkbnBvYVhMYU00ZHJVMGhfekZValdCS3BMX3VtTXlQT01YTFZUOFRGUl82Ml9NU1M2V2RUUUNIZ3ppQnhHakRHSHpoYko4SVZ3VFdJOA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xa0dkbnBvYVhMYU00ZHJVMGhfekZValdCS3BMX3VtTXlQT01YTFZUOFRGUl82Ml9NU1M2V2RUUUNIZ3ppQnhHakRHSHpoYko4SVZ3VFdJOA?oc=5\" target=\"_blank\">भारत: हर ",
+      "source": "UN News",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "कृषि से स्वास्थ्य तक, भारत में AI के फायदे दिखे: विश्व बैंक - DD News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTJuM1NtREdFVnU2Q0UzU3ZLSkVTV1JNUjc2Tm9ZQXo3a0Z1c01PUWMzQk1oVlZ6T1pnZzRmOUxZTzcwUWNCc3E3ZWRzWjIyc1lWZHpoOVEtbGZEeHMzWVR0MmJpR1Y1S3d5Snk0MjQzUzdXNGhGRVRLeUhRRnF5SkJNZkt4SkNBQjhjSW1sUlY1dms?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTJuM1NtREdFVnU2Q0UzU3ZLSkVTV1JNUjc2Tm9ZQXo3a0Z1c01PUWMzQk1oVlZ6T1pnZzRmOUxZTzcwUWNCc3E3ZWRzWjIyc1lWZHpoOVEtbGZEeHMzWVR0MmJpR1Y1S3d5Snk0Mj",
       "source": "DD News",
-      "pubDate": "2026-12-19T05:31:07.086Z",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "भारत-अमेरिका ट्रेड डील से किसानों को क्या मिला, जानें किसे होगा फायदा - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVZEdVhOQndYS2VLZ2ZSRUJ2SjYxeHVjYVI4OGFkU1FmU3M1ZXRDVVdLVWhWSUdNNldJVGotaENGYkg2dXgyOE01NnJvckhfNG9IQnN6dkVkUVY3SUNzWWo3VTJucXlnelZqeHBiM0dHMkFjaUFNSUp5cFZfWkVZbm9uTGJuOGx6alkxREhpbl9UZm4xdVlzNTN3a3dlSXZCZDNQb0FIdVdXUjRSYzNVcnRMNTVCQ2FIaFZDQWNZTFduQmtxeUxlc1lZaXpFb21PSFRrVjZWMmdNVDAyWnZIZdIB5gFBVV95cUxNUUxhWGQ2UFdWYkpDMHhVcFJqN2NEcW02dVZHcHptLTVBLUpqaFBUSl9pSF9za3lmUXZjd2ZSaU5qS05PcFRSOThMdHE3Z25uZ0ZiQ1BCQnBaSFFvN3pjQVZWS3p4UEkyUjhfTkxqekFxVEhuTEZFU0lXUVdlbHhoR0p3cldNQkhDQlR3Nl9hZ043d3pfV0JXN3ZtcFJuQmtmVHg2Q2tnYXY2YzM4ZFpUYndxRndCVE1ORUJVSDdGSmJNUlYzNEotdWNCa0ZHSWRIS0N0a1lLY0w3QXdFUWtlU0tGWDduQQ?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVZEdVhOQndYS2VLZ2ZSRUJ2SjYxeHVjYVI4OGFkU1FmU3M1ZXRDVVdLVWhWSUdNNldJVGotaENGYkg2dXgyOE01NnJvckhfNG9IQnN6dkVkUVY3SUNzWWo3VTJucXlnelZqeHBiM0",
+      "source": "AajTak",
+      "pubDate": "2026-12-20T05:26:18.294Z",
+      "image": ""
+    },
+    {
+      "title": "भारत-अमेरिका ट्रेड डील का सोयाबीन पर पड़ेगा असर? अमेरिका के मक्के से बने चारे से चिंता में किसान - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNC0yUVVXZU1qNEljV1hFUlBWOVN2S3RlM01iU0pCbkNKdURsbkVQLTFULUNQcHlyYTZhOWZuZ2NIVHhYSVFla1pWRTZEZUw4UlRYZTZRaEhnR1RXTElmd0NIdGM2UGxoUUNDM0JzYVZQSUhaM2dyWFR6dW9GcktfbmRFRFNuWGxPUHJGUWNjWDhIQUFuZ0pkVDRMZkhuY3BDZmczcWpaU2RDYmRscng5bDJpRi1hSmpBempmTzNsSUV6Z3Y5bTdpenJJbFpHZE0tVmVFOHkxNDlnR0NhaTFrakVobXBJQUNpSEd3eE9n0gHzAUFVX3lxTE5yNWdJV25idGdhR3FTRU9yRjE3ak5kcm5SNVFrdF8walNwVk9hRXBQaDZYblNod2RPTVNKQTgtNTE1cG5VRVV6OHZqOTNQSzBnaUxYdGhpNDlsN3d1d1NyMG5KQ2RTcHkzODFHYWRRR09XeFVNZF9RVy1GdW9pbjJhanpvVjM1QVhMMDVack1BTFBRN0FTZGR1ZWhCQjBDZTI0dFMwVVpBeGJTZjU5eEF5VFV4LThfcEk5U3FEVkdHUTRvZjU1Qm8tdEVrWVJ2Y2kwTmxOUW5JbnE2NWRfRGllYTdhY0d1YTE4bDlOcURJOTktOA?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNC0yUVVXZU1qNEljV1hFUlBWOVN2S3RlM01iU0pCbkNKdURsbkVQLTFULUNQcHlyYTZhOWZuZ2NIVHhYSVFla1pWRTZEZUw4UlRYZTZRaEhnR1RXTElmd0NIdGM2UGxoUUNDM0JzYV",
+      "source": "ETV Bharat",
+      "pubDate": "2026-12-20T05:26:18.294Z",
       "image": ""
     }
   ]
